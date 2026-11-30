@@ -7,8 +7,7 @@ name = "Flesh to Leather"
 summary = "Smelt rotten flesh into leather in a furnace"
 description = "Smelt rotten flesh into leather in a furnace. Hub build from the open source."
 authors = ["CGRLabs"]
-# Empty until the author signs in and claims this entry on the Hub.
-owners = []
+owners = ["CGRLabs"]
 license = "MIT"
 source = "https://github.com/CGR-Labs/flesh-to-leather"
 icon = "hub/icons/flesh_to_leather.png"

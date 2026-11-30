@@ -7,8 +7,7 @@ name = "Villager Names"
 summary = "Custom villager name tags for Horizon"
 description = "Custom villager name tags for Horizon."
 authors = ["CGRLabs"]
-# Empty until the author signs in and claims this entry on the Hub.
-owners = []
+owners = ["CGRLabs"]
 license = "MIT / open source"
 source = "https://github.com/CGR-Labs/villager-names"
 icon = "hub/icons/villager-names.png"

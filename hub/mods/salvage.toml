@@ -7,8 +7,7 @@ name = "Salvage"
 summary = "Salvage blocks back into their components"
 description = "Salvage blocks back into their components."
 authors = ["CGRLabs"]
-# Empty until the author signs in and claims this entry on the Hub.
-owners = []
+owners = ["CGRLabs"]
 license = "MIT / open source"
 source = "https://github.com/CGR-Labs/salvage"
 icon = "hub/icons/salvage.png"
