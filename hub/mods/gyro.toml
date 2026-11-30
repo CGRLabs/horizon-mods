@@ -7,8 +7,7 @@ name = "Gyro"
 summary = "Fly an elytra like an aircraft — bank, pitch and barrel-roll with the mouse"
 description = "Fly an elytra like an aircraft — bank, pitch and barrel-roll with the mouse."
 authors = ["CGRLabs"]
-# Empty until the author signs in and claims this entry on the Hub.
-owners = []
+owners = ["CGRLabs"]
 license = "MIT / open source"
 source = "https://github.com/CGR-Labs/gyro"
 icon = "hub/icons/gyro.png"
