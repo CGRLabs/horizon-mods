@@ -1,3 +1,10 @@
+<!-- hub-mirror -->
+> **Live catalogue:** the Horizon Hub publishes its current registry to
+> [`hub/`](hub/) - generated, one file per mod, downloads kept on the authors'
+> own release pages. Browse and submit at <https://horizon-hub-seven.vercel.app>.
+> The `mods/` folder below is the legacy upstream catalogue and its packages are
+> no longer hosted, so those links do not resolve.
+
 # Horizon mods
 
 The registry of what is made for [Horizon](https://github.com/horizon-rust/horizon): mods (`.hmod`), modpacks (`.hpack`)
