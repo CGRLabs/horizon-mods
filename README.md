@@ -36,7 +36,8 @@ it accepts, and how to have a project taken down.
 > **This workflow does not run here.** The `stage` and review workflows need
 > GitHub Actions, which is unavailable on this account, and this repository
 > publishes no releases, so there is no `staging` prerelease to receive uploads.
-> Submit and update mods through the Horizon Hub instead:/n> <https://horizon-hub-seven.vercel.app/#/submit>. Everything below is kept as
+> Submit and update mods through the Horizon Hub instead:
+> <https://horizon-hub-seven.vercel.app/#/submit>. Everything below is kept as
 > documentation of the original process.
 
 Submit with a pull request:
